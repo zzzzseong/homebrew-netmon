@@ -1,26 +1,26 @@
 class Netmon < Formula
   desc "Network monitoring CLI tool"
   homepage "https://github.com/zzzzseong/netmon"
-  version "1.8.0"
+  version "1.8.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/zzzzseong/netmon/releases/download/v1.8.0/netmon-darwin-amd64.tar.gz"
-      sha256 "15f3b1ffaea23549f18f67bee956d0315d7006a3e7ff0eb8927eacca71089ac2"
+      url "https://github.com/zzzzseong/netmon/releases/download/v1.8.1/netmon-darwin-amd64.tar.gz"
+      sha256 "564a447f6bebcfd48e8a14fd4f5f4bf8ed66cf73e560fba267679b6db509742f"
     elsif Hardware::CPU.arm?
-      url "https://github.com/zzzzseong/netmon/releases/download/v1.8.0/netmon-darwin-arm64.tar.gz"
-      sha256 "73d6f0c406c8b821f87c2b2043496fed1f42bac7ca4677a43f13b8d423ad0b13"
+      url "https://github.com/zzzzseong/netmon/releases/download/v1.8.1/netmon-darwin-arm64.tar.gz"
+      sha256 "6c8dd11c96a8e06e3be4c78ca212403355943867e9cf1320cfa8b715ec87eefb"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/zzzzseong/netmon/releases/download/v1.8.0/netmon-linux-amd64.tar.gz"
-      sha256 "3a2d11d1690ca274100de5dd13f38416e9113469872572799c4cbcc0727205ec"
+      url "https://github.com/zzzzseong/netmon/releases/download/v1.8.1/netmon-linux-amd64.tar.gz"
+      sha256 "10304199e4ce12f1315ef8c41015c83d6628daeadaf283541179d31f05ac9806"
     elsif Hardware::CPU.arm?
-      url "https://github.com/zzzzseong/netmon/releases/download/v1.8.0/netmon-linux-arm64.tar.gz"
-      sha256 "059afc9039634f4c9af5c38ffadb2a8b142b7539d92826c3d72d99df6cc73360"
+      url "https://github.com/zzzzseong/netmon/releases/download/v1.8.1/netmon-linux-arm64.tar.gz"
+      sha256 "b0d9ce3a9585114b2a8a0ac0d189a55b78b483e3a239fe63b0434b8689da7299"
     end
   end
 
